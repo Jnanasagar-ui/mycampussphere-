@@ -1,0 +1,6 @@
+{
+  "name": "CampusSphere",
+  "description": "University clubs, events, academic calendar, notices, faculty coordinators, and student registration portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
